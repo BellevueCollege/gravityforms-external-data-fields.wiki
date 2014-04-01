@@ -1,4 +1,4 @@
-Admin Notification:
+## Admin Notification:
 User can modify admin notification to include authentication information inside the form in following way:
 a)	Create Auth Field:
 1.	Add a ‘Single Line Text ’ field to the form. Go to the advanced tab and check checkbox 
@@ -10,7 +10,7 @@ a)	Create Auth Field:
 b)	No Auth Field:
 1.	If the user does not create an authentication field, information about user authentication will only be displayed in the admin notification. The form will not have any authentication information.
 
-File Upload Path:
+## File Upload Path:
 Gravity forms store files at a default location. 
 Eg: /var/www…./wp-content/uploads/gravity_forms/1-360e029abdcd1bab14fa72c4cd896c8a/2014/03
 User can change this location by setting the path in the config file.
