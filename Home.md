@@ -9,7 +9,7 @@ User can modify admin notification to include authentication information inside 
 * The value entered in the Parameter name should match the config constant “IS_AUTH” located in “gf_external_data_fields_config” class (Refer file: EXAMPLE-gravityforms-external-data-fields-config.php)
 * Add value to ‘IS_VERIFIED_MESSAGE’ and ‘IS_NOT_VERIFIED_MESSAGE’ constants located in “gf_external_data_fields_config” class (Refer file: EXAMPLE-gravityforms-external-data-fields-config.php). These messages will appear in the Authencation field created above.
 
-2. No Auth Field:
+No Auth Field:
 
 	If the user does not create an authentication field, information about user authentication will only be displayed in the admin notification. The form will not have any authentication information.
 
