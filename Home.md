@@ -10,8 +10,7 @@ User can modify admin notification to include authentication information inside 
 	If the user does not create an authentication field, information about user authentication will only be displayed in the admin notification. The form will not have any authentication information.
 
 ### File Upload Path:
-    * Gravity forms store files at a default location. 
-    Eg: /var/www…./wp-content/uploads/gravity_forms/1-360e029abdcd1bab14fa72c4cd896c8a/2014/03
+    * Gravity forms store files at a default location. Eg: /var/www…./wp-content/uploads/gravity_forms/1-360e029abdcd1bab14fa72c4cd896c8a/2014/03
     * User can change this location by setting the path in the config file.
     * Set Constants FILE_UPLOAD_PATH and FILE_UPLOAD_URL located in “gf_external_data_fields_config” class   (Refer file: EXAMPLE-gravityforms-external-data-fields-config.php) to your file storage path and url respectively.
 
