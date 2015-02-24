@@ -65,3 +65,12 @@ Eg: /var/www…./wp-content/uploads/gravity_forms/1-360e029abdcd1bab14fa72c4cd89
 User can change this location by setting the path in the config file.
 
 Set Constants FILE_UPLOAD_PATH and FILE_UPLOAD_URL located in “gf_external_data_fields_config” class (Refer file: EXAMPLE-gravityforms-external-data-fields-config.php) to your file storage path and url respectively.
+
+## Only allow login for Employees
+1. After configuring the form for authentication, add _allow="employees"_ to the Gravity Forms shortcode.
+2. To specify a redirect location for non-allowed (student) users, add _failure_redirect_url="my_url"_. If this is unset, the form will redirect to the college homepage.
+
+### Example:
+
+    [gravityform id="1" name="FYI" title="false" ajax="true"  
+    authenticate="true" allow="employees" failure_redirect_url="http://www.bellevuecollege.edu/fyi/denied/"]
